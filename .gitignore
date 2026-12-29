@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.zip
+processed/y_proba.npy.py

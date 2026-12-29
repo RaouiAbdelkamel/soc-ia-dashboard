@@ -1,0 +1,130 @@
+[
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.100",
+    "scenario":"port_scan",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook Port-scan",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Corréler les ports ciblés",
+      "Mettre 192.168.164.100 en watchlist",
+      "Demander une analyse réseau"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.101",
+    "scenario":"ssh_bruteforce",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook SSH brute-force",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Vérifier les logs d'authentification SSH",
+      "Proposer blocage simulé de 192.168.164.101",
+      "Escalader à un analyste"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.102",
+    "scenario":"port_scan",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook Port-scan",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Corréler les ports ciblés",
+      "Mettre 192.168.164.102 en watchlist",
+      "Demander une analyse réseau"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.103",
+    "scenario":"ssh_bruteforce",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook SSH brute-force",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Vérifier les logs d'authentification SSH",
+      "Proposer blocage simulé de 192.168.164.103",
+      "Escalader à un analyste"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.104",
+    "scenario":"port_scan",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook Port-scan",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Corréler les ports ciblés",
+      "Mettre 192.168.164.104 en watchlist",
+      "Demander une analyse réseau"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.105",
+    "scenario":"ssh_bruteforce",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook SSH brute-force",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Vérifier les logs d'authentification SSH",
+      "Proposer blocage simulé de 192.168.164.105",
+      "Escalader à un analyste"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.106",
+    "scenario":"port_scan",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook Port-scan",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Corréler les ports ciblés",
+      "Mettre 192.168.164.106 en watchlist",
+      "Demander une analyse réseau"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  },
+  {
+    "horodatage":"2026-12-18T20:15:05",
+    "source_ip":"192.168.164.107",
+    "scenario":"ssh_bruteforce",
+    "confiance_modele":1.0,
+    "priorite":"HAUTE",
+    "playbook":"Playbook SSH brute-force",
+    "actions_simulees":[
+      "Ouvrir un ticket SOC",
+      "Vérifier les logs d'authentification SSH",
+      "Proposer blocage simulé de 192.168.164.107",
+      "Escalader à un analyste"
+    ],
+    "decision_humaine":"VALIDE",
+    "resultat_simule":"Blocage simulé appliqué"
+  }
+]
